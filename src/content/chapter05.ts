@@ -1,3 +1,5 @@
+import { eul, euro, iga } from './josa'
+
 export const chapter05 = {
   intro:
     '4장의 잡음 섞인 방정식으로 진짜 암호를 만들어 봐요. 숫자가 작은 장난감이지만, 실제 표준 격자 암호도 뼈대는 똑같아요.',
@@ -49,9 +51,9 @@ export const chapter05 = {
     zoneOne: '1로 읽는 곳',
     legendClean: '잡음이 없을 때 자리',
     legendActual: '실제 d',
-    success: (bit: number) => `맞았어요. 숨긴 비트 ${bit}을(를) 그대로 꺼냈어요.`,
+    success: (bit: number) => `맞았어요. 숨긴 비트 ${bit}${eul(bit)} 그대로 꺼냈어요.`,
     failure: (hidden: number, read: number, sum: number) =>
-      `틀렸어요. 숨긴 비트는 ${hidden}인데 ${read}(으)로 읽혔어요. 잡음 합 ${sum > 0 ? '+' : ''}${sum}이(가) d를 경계 너머로 밀어냈어요.`,
+      `틀렸어요. 숨긴 비트는 ${hidden}인데 ${read}${euro(read)} 읽혔어요. 잡음 합 ${sum > 0 ? '+' : ''}${sum}${iga(sum)} d를 경계 너머로 밀어냈어요.`,
   },
 
   experiment: {

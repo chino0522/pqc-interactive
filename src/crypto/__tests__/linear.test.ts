@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { makeNoisySystem, modInverse, solveMod } from '../linear'
-import { mod } from '../mod'
+import { makeNoisySystem, solveMod } from '../linear'
+import { mod, modInverse } from '../mod'
 import { createRng } from '../random'
 
 describe('modInverse', () => {

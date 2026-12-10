@@ -2,22 +2,8 @@
  * mod q 연립방정식. 4장 "잡음 없는 방정식은 한 번에 풀린다"를 보여주는 데 쓴다.
  * q는 소수라고 가정한다.
  */
-import { mod } from './mod'
+import { mod, modInverse } from './mod'
 import type { Rng } from './random'
-
-/** x·y ≡ 1 (mod q)인 y. 없으면 RangeError. */
-export function modInverse(x: number, q: number): number {
-  // 확장 유클리드 호제법
-  let [oldR, r] = [mod(x, q), q]
-  let [oldS, s] = [1, 0]
-  while (r !== 0) {
-    const quotient = Math.floor(oldR / r)
-    ;[oldR, r] = [r, oldR - quotient * r]
-    ;[oldS, s] = [s, oldS - quotient * s]
-  }
-  if (oldR !== 1) throw new RangeError(`${x} has no inverse mod ${q}`)
-  return mod(oldS, q)
-}
 
 /** 정사각 연립방정식 A·x = b (mod q)의 해. 해가 하나로 정해지지 않으면 null. */
 export function solveMod(A: readonly (readonly number[])[], b: readonly number[], q: number): number[] | null {

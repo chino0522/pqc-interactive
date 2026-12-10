@@ -20,4 +20,22 @@ export const sources = {
     url: 'https://doi.org/10.1145/1060590.1060603',
     checked: '2026-12-09',
   },
+  shor1994: {
+    id: 'shor1994',
+    title: 'P. W. Shor, Algorithms for quantum computation: discrete logarithms and factoring (FOCS 1994)',
+    url: 'https://doi.org/10.1109/SFCS.1994.365700',
+    checked: '2026-12-09',
+  },
+  grover1996: {
+    id: 'grover1996',
+    title: 'L. K. Grover, A fast quantum mechanical algorithm for database search (STOC 1996)',
+    url: 'https://doi.org/10.1145/237814.237866',
+    checked: '2026-12-09',
+  },
+  rsaNumbers: {
+    id: 'rsaNumbers',
+    title: 'RSA numbers (Wikipedia): RSA-250은 250자리, 2020년 2월 약 2700 CPU 코어·년으로 분해. RSA-2048은 617자리',
+    url: 'https://en.wikipedia.org/wiki/RSA_numbers',
+    checked: '2026-12-09',
+  },
 } satisfies Record<string, Source>
