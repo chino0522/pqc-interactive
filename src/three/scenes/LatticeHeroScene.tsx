@@ -1,8 +1,9 @@
-import { Billboard, Instance, Instances, Line, OrbitControls } from '@react-three/drei'
+import { Instance, Instances, Line, OrbitControls } from '@react-three/drei'
 import * as THREE from 'three'
 import { combine, latticePoints, nearestPoint, type Vec } from '../../crypto/lattice'
 import { Arrow } from '../Arrow'
 import { SceneCanvas } from '../SceneCanvas'
+import { TargetMarker } from '../TargetMarker'
 import { useThemeColors } from '../useThemeColors'
 
 export type BasisKind = 'good' | 'bad'
@@ -60,17 +61,7 @@ export default function LatticeHeroScene({ basis, label }: { basis: BasisKind; l
         <sphereGeometry args={[0.13, 24, 16]} />
         <meshStandardMaterial color={colors.key} />
       </mesh>
-      {/* 무채색이라 목표점은 색 대신 늘 카메라를 향하는 고리로 구분한다 */}
-      <Billboard position={toVector3(TARGET)}>
-        <mesh>
-          <sphereGeometry args={[0.09, 24, 16]} />
-          <meshStandardMaterial color={colors.noise} />
-        </mesh>
-        <mesh>
-          <ringGeometry args={[0.16, 0.19, 48]} />
-          <meshBasicMaterial color={colors.noise} side={THREE.DoubleSide} />
-        </mesh>
-      </Billboard>
+      <TargetMarker position={toVector3(TARGET)} color={colors.noise} />
 
       <OrbitControls
         makeDefault

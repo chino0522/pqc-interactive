@@ -1,6 +1,6 @@
 import { chapter05 } from '../../content/chapter05'
 import type { KeyMaterial, PublicKey } from '../../crypto/toyLwe'
-import { formatSigned } from './format'
+import { formatSigned } from '../../lib/format'
 
 const text = chapter05.table
 

@@ -20,7 +20,7 @@ import {
 } from '../../crypto/toyLwe'
 import { DecryptDial } from './DecryptDial'
 import { FailureExperiment } from './FailureExperiment'
-import { formatSigned } from './format'
+import { formatSigned } from '../../lib/format'
 import { KeyTable } from './KeyTable'
 
 const MAX_NOISE = 24
