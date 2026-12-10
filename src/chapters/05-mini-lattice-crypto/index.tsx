@@ -112,7 +112,7 @@ export default function Chapter05() {
                   value={noiseBound}
                   onChange={(event) => setNoiseBound(Number(event.target.value))}
                   aria-valuetext={t.key.noiseValue(noiseBound)}
-                  className="w-full max-w-xs accent-ink"
+                  className="h-11 w-full max-w-xs accent-ink"
                 />
                 <span className="font-mono tabular-nums">±{noiseBound}</span>
               </div>

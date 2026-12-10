@@ -14,7 +14,7 @@ export function PrimePicker({ picked, onChange }: { picked: number[]; onChange: 
 
   return (
     <div>
-      <div role="group" aria-label={t.gridLabel} className="grid grid-cols-9 gap-1.5 sm:grid-cols-[repeat(13,minmax(0,1fr))]">
+      <div role="group" aria-label={t.gridLabel} className="grid grid-cols-6 gap-1.5 sm:grid-cols-[repeat(13,minmax(0,1fr))]">
         {PRIMES.map((prime) => {
           const isPicked = picked.includes(prime)
           return (

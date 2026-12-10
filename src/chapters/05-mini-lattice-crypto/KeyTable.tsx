@@ -50,7 +50,7 @@ export function KeyTable({
                 className={`border-b border-grid transition-colors ${picked ? 'bg-key-soft' : ''}`}
               >
                 <td className="py-1.5 pr-2">
-                  <label className="flex min-h-9 cursor-pointer items-center gap-2 font-sans text-sm">
+                  <label className="flex min-h-11 cursor-pointer items-center gap-2 font-sans text-sm">
                     <input
                       type="checkbox"
                       checked={picked}

@@ -35,7 +35,7 @@ export default function MailboxScene({ letterCount, open, shakeKey, insertKey, o
   const [dragging, setDragging] = useState(false)
 
   return (
-    <SceneCanvas label={label} camera={{ position: [2.1, 1.3, 4.1], fov: 38 }} className="h-full">
+    <SceneCanvas label={label} camera={{ position: [2.1, 1.3, 4.1], fov: 38 }} className="h-full" fitNarrow>
       <group>
         {/* 기둥과 몸통 */}
         <mesh position={[0, -0.6, 0]}>

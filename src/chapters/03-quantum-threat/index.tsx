@@ -54,7 +54,7 @@ export default function Chapter03() {
     <div>
       <p className="max-w-prose text-lg">{t.intro}</p>
 
-      <section aria-labelledby="pattern-heading" className="mt-12 grid gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-16">
+      <section aria-labelledby="pattern-heading" className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-16">
         <div>
           <h2 id="pattern-heading" className="text-2xl font-bold">
             1. {t.pattern.heading}
@@ -80,7 +80,7 @@ export default function Chapter03() {
                     type="button"
                     aria-pressed={a === base}
                     onClick={() => changeA(base)}
-                    className="min-h-10 min-w-10 rounded-md border px-2 font-mono tabular-nums transition-colors aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper not-aria-pressed:border-grid not-aria-pressed:hover:border-ink"
+                    className="min-h-11 min-w-11 rounded-md border px-2 font-mono tabular-nums transition-colors aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper not-aria-pressed:border-grid not-aria-pressed:hover:border-ink"
                   >
                     {base}
                   </button>
@@ -151,13 +151,13 @@ export default function Chapter03() {
           </div>
         </div>
         <div>
-          <aside className="rounded-xl border-2 border-dashed border-noise px-5 py-4">
+          <div role="note" className="rounded-xl border-2 border-dashed border-noise px-5 py-4">
             <p className="font-semibold">
               <span aria-hidden>✗ </span>
               {t.quantum.mythTitle}
             </p>
             <p className="mt-2">{t.quantum.myth}</p>
-          </aside>
+          </div>
           <Callout tone="note">{t.quantum.aes}</Callout>
           <p className="text-sm text-muted">
             {ui.sourcesHeading}:{' '}

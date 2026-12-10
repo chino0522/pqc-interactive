@@ -63,7 +63,7 @@ export function FactorChallenge() {
               setDigits(Number(event.target.value))
               resetAnswers()
             }}
-            className="w-full max-w-xs accent-ink"
+            className="h-11 w-full max-w-xs accent-ink"
           />
           <span className="font-mono tabular-nums">{digits}</span>
         </div>

@@ -14,7 +14,7 @@ export const chapter03 = {
     yAxis: (a: number, N: number) => `${a}ˣ mod ${N}`,
     barAria: (x: number, value: number) => `x = ${x}, 값 ${value}`,
     readout: (x: number, value: number) => `x = ${x}일 때 값은 ${value}`,
-    readoutIdle: '막대에 마우스를 올리면 값이 보여요.',
+    readoutIdle: '막대에 마우스를 올리거나 막대를 누르면 값이 보여요.',
     start: 'x = 0은 출발점이라 늘 1이에요. 그다음에 다시 1이 되는 곳을 찾아보세요.',
     notOne: (x: number, value: number) => `x = ${x}의 값은 ${ieyo(value)}. 값이 1인 막대를 찾아보세요.`,
     later: '값은 1이 맞지만, 더 앞에 1이 되는 막대가 있어요.',

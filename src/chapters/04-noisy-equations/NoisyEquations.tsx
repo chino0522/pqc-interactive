@@ -50,7 +50,7 @@ export function NoisyEquations() {
               value={noiseBound}
               onChange={(event) => changeNoise(Number(event.target.value))}
               aria-valuetext={t.noiseValue(noiseBound)}
-              className="w-full max-w-xs accent-ink"
+              className="h-11 w-full max-w-xs accent-ink"
             />
             <span className="font-mono tabular-nums">±{noiseBound}</span>
           </div>

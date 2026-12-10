@@ -15,7 +15,7 @@ export function Layout() {
     <MotionConfig reducedMotion="user">
       <div className="mx-auto flex min-h-dvh max-w-7xl flex-col px-4 sm:px-8 lg:px-12">
         <header className="flex h-16 items-center">
-          <Link to="/" className="text-lg font-semibold tracking-tight">
+          <Link to="/" className="inline-flex min-h-11 items-center text-lg font-semibold tracking-tight">
             {ui.siteName}
           </Link>
         </header>

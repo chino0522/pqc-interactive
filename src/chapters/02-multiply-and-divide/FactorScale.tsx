@@ -41,7 +41,7 @@ export function FactorScale() {
             value={digits}
             onChange={(event) => setDigits(Number(event.target.value))}
             aria-valuetext={t.digitsValue(digits)}
-            className="w-full max-w-xs accent-ink"
+            className="h-11 w-full max-w-xs accent-ink"
           />
           <span className="font-mono tabular-nums">{digits}</span>
         </div>
@@ -52,7 +52,7 @@ export function FactorScale() {
               type="button"
               aria-pressed={digits === preset.digits}
               onClick={() => setDigits(preset.digits)}
-              className="min-h-10 rounded-md border px-3 text-sm font-semibold transition-colors aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper not-aria-pressed:border-grid not-aria-pressed:hover:border-ink"
+              className="min-h-11 rounded-md border px-3 text-sm font-semibold transition-colors aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper not-aria-pressed:border-grid not-aria-pressed:hover:border-ink"
             >
               {preset.label}
             </button>

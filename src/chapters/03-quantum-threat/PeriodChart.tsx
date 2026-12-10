@@ -76,11 +76,19 @@ export function PeriodChart({
             })}
           </div>
           <div aria-hidden className="mt-1 flex gap-[2px] font-mono text-[11px] text-muted tabular-nums">
-            {values.map((_, x) => (
-              <span key={x} className={`min-w-0 flex-1 text-center ${period !== null && x % period === 0 ? 'font-semibold text-ink' : ''}`}>
-                {x}
-              </span>
-            ))}
+            {values.map((_, x) => {
+              const isRepeatPoint = period !== null && x % period === 0
+              // 좁은 화면에서는 두 자리 숫자가 겹치므로 5의 배수와 반복 지점만 남긴다
+              const hideOnNarrow = !isRepeatPoint && x % 5 !== 0
+              return (
+                <span
+                  key={x}
+                  className={`min-w-0 flex-1 text-center whitespace-nowrap ${isRepeatPoint ? 'font-semibold text-ink' : ''} ${hideOnNarrow ? 'max-sm:invisible' : ''}`}
+                >
+                  {x}
+                </span>
+              )
+            })}
           </div>
           <figcaption className="mt-2 text-center text-sm text-muted">x</figcaption>
         </div>

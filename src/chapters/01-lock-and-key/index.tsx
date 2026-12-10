@@ -149,7 +149,7 @@ export default function Chapter01() {
             <tr className="border-b border-grid">
               <th scope="col" className="py-2 pr-4 font-normal">{chapter01.mapping.columns.analogy}</th>
               <th scope="col" className="py-2 pr-4 font-normal">{chapter01.mapping.columns.real}</th>
-              <th scope="col" className="py-2 font-normal" />
+              <th scope="col" className="py-2 font-normal"><span className="sr-only">{chapter01.mapping.columns.note}</span></th>
             </tr>
           </thead>
           <tbody>

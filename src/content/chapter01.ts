@@ -31,7 +31,7 @@ export const chapter01 = {
       { analogy: '편지 넣기', real: '암호화', note: '공개 열쇠만 있으면 누구나 할 수 있어요.' },
       { analogy: '꺼내 읽기', real: '복호화', note: '비밀 열쇠가 있어야만 할 수 있어요.' },
     ],
-    columns: { analogy: '우체통', real: '공개 열쇠 암호' },
+    columns: { analogy: '우체통', real: '공개 열쇠 암호', note: '설명' },
     where: '웹사이트 주소 앞의 자물쇠(HTTPS), 메신저, 소프트웨어 업데이트 서명 등 거의 모든 곳에서 이 방식을 써요.',
     next: '그런데 이 우체통은 무엇으로 만들까요? 다음 장에서 수학으로 만든 우체통, RSA를 만나요.',
   },

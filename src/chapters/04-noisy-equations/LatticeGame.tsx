@@ -90,7 +90,7 @@ export function LatticeGame() {
       <p className="mt-3 max-w-prose">{t.body}</p>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,4fr)] lg:gap-12">
-        <div className="h-[440px] lg:h-[540px]">
+        <div className="h-[320px] sm:h-[440px] lg:h-[540px]">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div
               key={dim}

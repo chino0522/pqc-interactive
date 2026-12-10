@@ -47,6 +47,7 @@ export const ui = {
     body: '다음 장으로 넘어가거나 목록에서 다른 장을 골라 보세요.',
   },
   moreInfo: '더 알아보기',
+  resetView: '처음 각도로',
   quiz: {
     heading: '확인 문제',
     correct: '정답이에요.',

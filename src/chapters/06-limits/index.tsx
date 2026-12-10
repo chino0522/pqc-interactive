@@ -46,7 +46,7 @@ export default function Chapter06() {
                 {item.name}
               </p>
               <p className="mt-2">{item.body}</p>
-              <a href={item.source.url} target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm text-muted underline underline-offset-2">
+              <a href={item.source.url} target="_blank" rel="noreferrer" className="mt-1 inline-flex min-h-11 items-center text-sm text-muted underline underline-offset-2">
                 {item.source.label}
               </a>
             </li>
@@ -101,7 +101,7 @@ export default function Chapter06() {
               <div>
                 <p className="font-semibold">{item.title}</p>
                 <p className="mt-1">{item.body}</p>
-                <a href={item.source.url} target="_blank" rel="noreferrer" className="mt-1 inline-block text-sm text-muted underline underline-offset-2">
+                <a href={item.source.url} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-sm text-muted underline underline-offset-2">
                   {item.source.label}
                 </a>
               </div>
