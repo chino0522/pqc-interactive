@@ -15,7 +15,7 @@ export function ChapterPage() {
   if (!chapter || !Content) return <NotFound />
 
   return (
-    <article>
+    <article className="mx-auto max-w-3xl">
       <LatticeProgress current={chapter} />
 
       <header className="mt-8 mb-10">
