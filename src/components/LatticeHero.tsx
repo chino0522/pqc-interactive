@@ -40,7 +40,7 @@ export function LatticeHero({ caption }: { caption: string }) {
         aria-label={caption}
       >
         {points.map((p) => (
-          <circle key={p.key} cx={p.x} cy={p.y} r={3} className="fill-muted/60" />
+          <circle key={p.key} cx={p.x} cy={p.y} r={3} className="fill-lattice" />
         ))}
 
         <motion.g
@@ -60,13 +60,21 @@ export function LatticeHero({ caption }: { caption: string }) {
           <circle cx={nearest.x} cy={nearest.y} r={7} className="fill-key" />
         </motion.g>
 
-        <motion.circle
-          r={5}
-          className="fill-noise"
-          initial={reduceMotion ? false : { cx: nearest.x, cy: nearest.y, opacity: 0 }}
-          animate={{ cx: target.x, cy: target.y, opacity: 1 }}
-          transition={{ duration: 0.9, ease: 'easeOut' }}
-        />
+        {/* 무채색이라 목표점은 색 대신 고리로 구분한다 */}
+        {[
+          { r: 4.5, className: 'fill-noise' },
+          { r: 9, className: 'fill-none stroke-noise', strokeWidth: 1.5 },
+        ].map(({ r, className, strokeWidth }) => (
+          <motion.circle
+            key={r}
+            r={r}
+            className={className}
+            strokeWidth={strokeWidth}
+            initial={reduceMotion ? false : { cx: nearest.x, cy: nearest.y, opacity: 0 }}
+            animate={{ cx: target.x, cy: target.y, opacity: 1 }}
+            transition={{ duration: 0.9, ease: 'easeOut' }}
+          />
+        ))}
       </svg>
       <figcaption className="mt-3 text-sm text-muted">{caption}</figcaption>
     </figure>

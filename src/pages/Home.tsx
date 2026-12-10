@@ -14,7 +14,7 @@ export function Home() {
           <p className="mt-6 max-w-[36ch] text-lg text-muted xl:text-xl">{ui.home.intro}</p>
           <Link
             to={chapterPath(chapters[0])}
-            className="mt-10 inline-flex min-h-12 items-center rounded-lg bg-ink px-7 text-lg font-semibold text-paper transition-colors hover:bg-key"
+            className="mt-10 inline-flex min-h-12 items-center rounded-lg bg-ink px-7 text-lg font-semibold text-paper transition-colors hover:bg-ink/80"
           >
             {ui.home.start}
           </Link>

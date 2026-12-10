@@ -5,35 +5,36 @@
 @import '@fontsource/ibm-plex-mono/400.css';
 
 /*
-  색은 의미를 가진다.
-  key   = 열쇠·정답·진행 중인 것
-  noise = 잡음·오답·경고
-  나머지는 모눈종이(paper)와 잉크(ink)의 조용한 바탕이다.
+  무채색 팔레트. 의미는 색상이 아니라 명도·크기·모양으로 구분한다.
+  key     = 열쇠·정답·진행 중인 것 (가장 진한 색)
+  noise   = 잡음·오답·경고 (중간 회색 + 고리·아이콘 같은 모양 단서)
+  lattice = 격자점 (옅은 회색)
 */
 :root {
-  --paper: #f3f6fa;
-  --paper-raised: #ffffff;
-  --ink: #16213e;
-  --muted: #5b6b86;
-  --grid: #d5deea;
-  --key: #1f7a6d;
-  --key-soft: #d7ede9;
-  --noise: #c8414f;
-  --noise-soft: #f8dfe2;
+  --paper: #ffffff;
+  --paper-raised: #f5f5f5;
+  --ink: #1f1f1f;
+  --muted: #6e6e6e;
+  --grid: #e4e4e4;
+  --lattice: #b4b4b4;
+  --key: #000000;
+  --key-soft: #ededed;
+  --noise: #8c8c8c;
+  --noise-soft: #f3f3f3;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0e1525;
-    --paper-raised: #16203a;
-    --ink: #e6ecf5;
-    --muted: #93a3bf;
-    --grid: #22304a;
-    --key: #4fc1ae;
-    --key-soft: #15363a;
-    --noise: #f07a8a;
-    --noise-soft: #3a1c28;
-  }
+/* 기본은 흰 바탕. 다크 테마는 사용자가 직접 켤 때만(<html data-theme="dark">) 쓴다. */
+:root[data-theme='dark'] {
+  --paper: #121212;
+  --paper-raised: #1c1c1c;
+  --ink: #ececec;
+  --muted: #9a9a9a;
+  --grid: #2a2a2a;
+  --lattice: #575757;
+  --key: #ffffff;
+  --key-soft: #262626;
+  --noise: #8a8a8a;
+  --noise-soft: #222222;
 }
 
 @theme inline {
@@ -42,6 +43,7 @@
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-grid: var(--grid);
+  --color-lattice: var(--lattice);
   --color-key: var(--key);
   --color-key-soft: var(--key-soft);
   --color-noise: var(--noise);
