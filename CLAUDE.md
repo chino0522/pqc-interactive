@@ -37,7 +37,7 @@ npm run dev        # 개발 서버
 npm run build      # 프로덕션 빌드
 npm run preview    # 빌드 결과 확인
 npm run test       # Vitest
-npm run lint       # ESLint
+npm run lint       # oxlint
 npm run typecheck  # tsc --noEmit
 ```
 

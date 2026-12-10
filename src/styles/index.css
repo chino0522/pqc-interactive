@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+@import '@fontsource/ibm-plex-sans-kr/400.css';
+@import '@fontsource/ibm-plex-sans-kr/600.css';
+@import '@fontsource/ibm-plex-sans-kr/700.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+
+/*
+  색은 의미를 가진다.
+  key   = 열쇠·정답·진행 중인 것
+  noise = 잡음·오답·경고
+  나머지는 모눈종이(paper)와 잉크(ink)의 조용한 바탕이다.
+*/
+:root {
+  --paper: #f3f6fa;
+  --paper-raised: #ffffff;
+  --ink: #16213e;
+  --muted: #5b6b86;
+  --grid: #d5deea;
+  --key: #1f7a6d;
+  --key-soft: #d7ede9;
+  --noise: #c8414f;
+  --noise-soft: #f8dfe2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1525;
+    --paper-raised: #16203a;
+    --ink: #e6ecf5;
+    --muted: #93a3bf;
+    --grid: #22304a;
+    --key: #4fc1ae;
+    --key-soft: #15363a;
+    --noise: #f07a8a;
+    --noise-soft: #3a1c28;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-grid: var(--grid);
+  --color-key: var(--key);
+  --color-key-soft: var(--key-soft);
+  --color-noise: var(--noise);
+  --color-noise-soft: var(--noise-soft);
+
+  --font-sans: 'IBM Plex Sans KR', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    /* 모눈종이 배경 — 격자가 이 사이트의 주인공이다 */
+    background-image:
+      linear-gradient(to right, color-mix(in srgb, var(--grid) 55%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--grid) 55%, transparent) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--key);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
