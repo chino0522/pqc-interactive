@@ -47,6 +47,12 @@ export const ui = {
     body: '다음 장으로 넘어가거나 목록에서 다른 장을 골라 보세요.',
   },
   moreInfo: '더 알아보기',
+  quiz: {
+    heading: '확인 문제',
+    correct: '정답이에요.',
+    wrong: '다시 골라 보세요.',
+  },
+  sourcesHeading: '출처',
   notFound: {
     title: '찾는 페이지가 없어요',
     body: '주소가 바뀌었을 수 있어요. 목록에서 장을 다시 골라 주세요.',

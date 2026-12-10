@@ -3,6 +3,7 @@ import { ui } from '../content/ui'
 import { useCan3D } from '../three/support'
 import type { BasisKind } from '../three/scenes/LatticeHeroScene'
 import { LatticeHero } from './LatticeHero'
+import { Segmented } from './Segmented'
 
 // three.js는 이 장면을 처음 그릴 때만 불러온다.
 const LatticeHeroScene = lazy(() => import('../three/scenes/LatticeHeroScene'))
@@ -26,23 +27,12 @@ export function Hero3D() {
       </div>
 
       <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-3">
-        <div
-          role="group"
-          aria-label={text.basisLabel}
-          className="inline-flex rounded-lg border border-grid bg-paper-raised p-1"
-        >
-          {BASIS_KINDS.map((kind) => (
-            <button
-              key={kind}
-              type="button"
-              aria-pressed={basis === kind}
-              onClick={() => setBasis(kind)}
-              className="min-h-10 rounded-md px-4 font-semibold transition-colors aria-pressed:bg-ink aria-pressed:text-paper not-aria-pressed:text-muted not-aria-pressed:hover:text-ink"
-            >
-              {text.basis[kind].button}
-            </button>
-          ))}
-        </div>
+        <Segmented
+          label={text.basisLabel}
+          options={BASIS_KINDS.map((kind) => ({ value: kind, label: text.basis[kind].button }))}
+          value={basis}
+          onChange={setBasis}
+        />
         <p className="text-sm text-muted">{text.dragHint}</p>
       </div>
 
